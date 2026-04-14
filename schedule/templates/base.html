@@ -1,0 +1,36 @@
+﻿<!DOCTYPE html>
+<html lang='ru'>
+<head>
+    <meta charset='UTF-8'>
+    <title>{% block title %}Учебный портал{% endblock %}</title>
+    <style>
+        body { font-family: Arial; margin:0; padding:0; }
+        header { background:#2c3e50; color:white; padding:20px; text-align:center; }
+        nav { background:#34495e; padding:15px; text-align:center; }
+        nav a { color:white; margin:0 15px; text-decoration:none; }
+        main { padding:20px; min-height:70vh; }
+        footer { background:#2c3e50; color:white; text-align:center; padding:15px; }
+        button { background:#2c3e50; color:white; padding:10px 20px; border:none; border-radius:5px; cursor:pointer; }
+    </style>
+</head>
+<body>
+    <header><h1>📚 Система управления курсами</h1></header>
+    <nav>
+        <a href='/schedule/teachers/'>Преподаватели</a>
+        <a href='/schedule/courses/'>Курсы</a>
+        <a href='/schedule/students/'>Студенты</a>
+        <a href='/schedule/teachers/create/'>Добавить преподавателя</a>
+        <a href='/schedule/courses/create/'>Добавить курс</a>
+        <a href='/catalog/'>Каталог</a>
+    </nav>
+    <main>{% block content %}{% endblock %}</main>
+    <footer><p>&copy; 2026 Учебный портал</p></footer>
+</body>
+</html>
+<nav>
+    <a href="{% url 'schedule:teacher_index' %}">👨‍🏫 Преподаватели</a>
+    <a href="{% url 'schedule:teacher_create' %}">➕ Добавить преподавателя</a>
+    <a href="{% url 'schedule:course_index' %}">📖 Курсы</a>
+    <a href="{% url 'schedule:student_index' %}">👨‍🎓 Студенты</a>
+    <a href="/">🏠 На главную</a>
+</nav>

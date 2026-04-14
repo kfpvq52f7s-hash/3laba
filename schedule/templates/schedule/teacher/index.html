@@ -1,0 +1,42 @@
+﻿{% extends 'schedule/base.html' %}
+
+{% block title %}Преподаватели{% endblock %}
+
+{% block content %}
+<h1>👨‍🏫 Преподаватели</h1>
+
+<a href="{% url 'schedule:teacher_create' %}" class="add-button">➕ Добавить преподавателя</a>
+
+{% if teachers %}
+    <div class="card">
+        <table>
+            <thead>
+                <tr>
+                    <th>Фамилия</th>
+                    <th>Имя</th>
+                    <th>Email</th>
+                    <th>Телефон</th>
+                    <th>Опыт</th>
+                    <th>Кабинет</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for teacher in teachers %}
+                <tr>
+                    <td>{{ teacher.last_name }}</td>
+                    <td>{{ teacher.first_name }}</td>
+                    <td>{{ teacher.email }}</td>
+                    <td>{{ teacher.phone|default:"-" }}</td>
+                    <td>{{ teacher.info.experience_years|default:"-" }}</td>
+                    <td>{{ teacher.info.office|default:"-" }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+{% else %}
+    <div class="card">
+        <p>😕 Нет преподавателей. Нажмите кнопку <strong>"Добавить преподавателя"</strong>.</p>
+    </div>
+{% endif %}
+{% endblock %}

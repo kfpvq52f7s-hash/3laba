@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог курсов - Главная</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background: #34495e;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            padding: 5px 10px;
+            border-radius: 5px;
+        }
+
+        nav a:hover {
+            background: #555;
+        }
+
+        main {
+            padding: 40px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            min-height: 70vh;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 50px;
+            background: white;
+            border-radius: 10px;
+            margin-bottom: 30px;
+        }
+
+        .hero h2 {
+            font-size: 36px;
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background: #2c3e50;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            display: inline-block;
+        }
+
+        .btn:hover {
+            background: #555;
+        }
+
+        .features {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 40px;
+        }
+
+        .feature {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            width: 30%;
+            text-align: center;
+        }
+
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>📚 Каталог курсов</h1>
+    </header>
+
+    <nav>
+        <a href="/catalog/">Главная</a>
+        <a href="/catalog/courses/">Курсы</a>
+        <a href="/catalog/authors/">Авторы</a>
+        <a href="/catalog/info/">О проекте</a>
+        <a href="/schedule/">Расписание</a>
+    </nav>
+
+    <main>
+        <div class="hero">
+            <h2>Добро пожаловать в Каталог курсов!</h2>
+            <p>Выберите свой путь обучения и начните изучать современные технологии</p>
+            <a href="/catalog/courses/" class="btn">Смотреть курсы →</a>
+        </div>
+
+        <div class="features">
+            <div class="feature">
+                <h3>🎓 4+ курсов</h3>
+                <p>Разнообразные направления для изучения</p>
+            </div>
+            <div class="feature">
+                <h3>👨‍🏫 Опытные авторы</h3>
+                <p>Профессионалы своего дела</p>
+            </div>
+            <div class="feature">
+                <h3>📅 Гибкий график</h3>
+                <p>Учитесь в удобное время</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Каталог курсов. Все права защищены.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,36 @@
+﻿{% extends 'schedule/base.html' %}
+
+{% block title %}Курсы{% endblock %}
+
+{% block content %}
+<h1>📖 Курсы</h1>
+
+<a href="{% url 'schedule:course_create' %}" class="add-button" style="background: #17a2b8;">📚 Добавить курс</a>
+
+{% if courses %}
+    <div class="card">
+        <table>
+            <thead>
+                <tr>
+                    <th>Название курса</th>
+                    <th>Преподаватель</th>
+                    <th>Студентов</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for course in courses %}
+                <tr>
+                    <td>{{ course.name }}</td>
+                    <td>{{ course.teacher.last_name|default:"-" }} {{ course.teacher.first_name|default:"" }}</td>
+                    <td>{{ course.students.count }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+{% else %}
+    <div class="card">
+        <p>😕 Нет курсов. Нажмите кнопку <strong>"Добавить курс"</strong>.</p>
+    </div>
+{% endif %}
+{% endblock %}
